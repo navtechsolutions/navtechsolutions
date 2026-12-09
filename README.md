@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img src="assets/navtech-wordmark.svg" width="360" alt="NAVTECH SOLUTIONS"/>
+<img width="360" alt="navtech-logo" src="https://github.com/user-attachments/assets/1f23fce2-3dd4-4cb0-9e6a-48daba3f1ab1" />
 
 <br/>
 
