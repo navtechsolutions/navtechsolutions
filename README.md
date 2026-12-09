@@ -16,7 +16,7 @@
 
 <br/>
 
-<a href="https://navtechsolution.netlify.app/">
+<a href="https://navtechsolutions.site">
   <img src="https://img.shields.io/badge/EXPLORE_NAVTECH-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore NavTech"/>
 </a>
 &nbsp;
@@ -55,7 +55,7 @@ The NavTech ecosystem brings vehicle tracking devices, communication infrastruct
 | **Hardware** | GPS / AIS 140 |
 | **Infrastructure** | Connected IoT |
 | **Software** | Fleet command |
-| **Website** | [navtechsolution.netlify.app](https://navtechsolution.netlify.app/) |
+| **Website** | [navtechsolutions.site](https://navtechsolutions.site) |
 
 </td>
 </tr>
